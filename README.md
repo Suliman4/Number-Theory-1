@@ -4,7 +4,7 @@ This repository contains foundational C++ implementations for basic Number Theor
 
 ## Topics Covered
 
-### 1. Greatest Common Divisor (GCD) [View Code](/Number%20Theory/Numbers/main.cpp#L7-L10)
+### 1. Greatest Common Divisor (GCD)
 The GCD of two integers is the largest positive integer that divides each of the integers without a remainder. We use the Euclidean algorithm which is efficient and runs in $O(\log(\min(a, b)))$.
 
 ```cpp
